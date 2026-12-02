@@ -1,0 +1,20 @@
+{
+  "brand": "WSO",
+  "name": "Worldwide Supply Operations",
+  "legalName": "Worldwide Supply Operation S.L.",
+  "siteUrl": "https://wsonet.com",
+  "draftUrl": "https://egarcia-commits.github.io/wsonet",
+  "draftBase": "/wsonet/",
+  "defaultLang": "es",
+  "contact": {
+    "email": "info@wsonet.com",
+    "phone": "+34 91 140 59 24",
+    "phoneE164": "+34911405924",
+    "street": "C/ Playa de Riazor, 22, oficina 4 C",
+    "postalCode": "28042",
+    "city": "Madrid",
+    "countryCode": "ES"
+  },
+  "stats": null,
+  "year": 2026
+}
