@@ -149,7 +149,7 @@ const h2 = (lines, idAttr, cls = '') => `<h2 class="h2${cls}"${idAttr ? ` id="${
 /* ---------- home ---------- */
 function home(l) {
   const t = T[l], id = t.ids, f = t.contact.form;
-  const stats = PROD ? (Array.isArray(cfg.stats) && cfg.stats.length === 4 ? cfg.stats : null) : ['[X]', '[X]', '[X]', '[X]'];
+  const stats = Array.isArray(cfg.stats) && cfg.stats.length === 4 ? cfg.stats : null;
   return `${head(l, 'home', t.seo.title, t.seo.description, pageLd(l, 'home', t.seo.title, t.seo.description, [[l === 'es' ? 'Inicio' : 'Home', abs(l, 'home')]]))}
 ${header(l, 'home')}
 <main id="main">
@@ -211,7 +211,7 @@ ${header(l, 'home')}
 <section class="sec track" id="${id.track}" aria-labelledby="h-track">
   <div class="wrap">
     <div class="split split--end"><div>${eyebrow(t.track.eyebrow)}${h2(t.track.title, 'h-track')}</div><p class="side">${esc(t.track.text)}</p></div>
-    ${stats ? `<ul class="stats${PROD ? '' : ' stats--draft'}">${t.track.stats.map((s, i) => `<li><span class="stats__n">${esc(stats[i])}</span><span class="stats__l">${esc(s)}</span></li>`).join('')}</ul>${PROD ? '' : `<p class="stats__note">${esc(t.track.draftNote)}</p>`}` : ''}
+    ${stats ? `<ul class="stats">${t.track.stats.map((s, i) => `<li><span class="stats__n">${esc(stats[i])}</span><span class="stats__l">${esc(s)}</span>${i === 1 ? `<span class="stats__x">${esc(t.track.countries)}</span>` : ''}</li>`).join('')}</ul>` : ''}
     <div class="cards">${t.track.cards.map(c => `<article class="card">${img(c[0], c[4], '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 400px', 'card__img')}<p class="card__k">${esc(c[1])}</p><h3>${esc(c[2])}</h3><p>${esc(c[3])}</p></article>`).join('')}</div>
   </div>
 </section>

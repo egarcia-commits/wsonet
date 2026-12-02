@@ -8,7 +8,7 @@ module.exports = {
       description: 'WSO connects international producers with industrial buyers in Europe, Latin America and the Gulf: fuels, lubricants, petrochemicals and fertilizers.',
       ogAlt: 'Conceptual image of an LNG terminal at dusk',
       legalTitle: 'Legal information and privacy | WSO',
-      legalDescription: 'Legal notice and privacy information for wsonet.com, the website of Worldwide Supply Operation S.L., Madrid.',
+      legalDescription: 'Legal notice and privacy information for wsonet.com, the website of Worldwide Supply Operations S.L., Madrid.',
       notFoundTitle: 'Page not found | WSO'
     },
     skip: 'Skip to content',
@@ -86,8 +86,8 @@ module.exports = {
     track: {
       eyebrow: 'Track record', title: ['Operations,', 'not promises.'],
       text: 'Years of international purchasing and supplier relationships across Asia, with goods delivered to customers in Spain and abroad.',
-      stats: ['years in international trade', 'countries of origin', 'operations completed', 'containers or tonnes shipped'],
-      draftNote: 'Draft: figures pending confirmation by WSO. Do not publish with placeholders.',
+      stats: ['years in foreign trade', 'countries of origin', 'operations completed', 'containers shipped'],
+      countries: 'China, India, Vietnam, Turkey, Malaysia, Peru, Brazil and more.',
       cards: [
         ['solar-glass', 'Industry and energy', 'Glass and solar solutions', 'Solar glass, low emissivity glass, float glass and mirrors for concentrated solar power.', 'Conceptual image of concentrated solar power mirrors'],
         ['manufacturing', 'Suppliers and competitiveness', 'Sourcing and manufacturing', 'Supplier identification and international manufacturing alternatives to make industrial purchasing more competitive.', 'Conceptual image of an industrial foundry'],
@@ -116,12 +116,12 @@ module.exports = {
     legal: {
       title: 'Legal information and privacy', crumb: 'Legal information and privacy', home: 'Home', back: 'Back to home',
       sections: [
-        ['Website operator', ['Worldwide Supply Operation S.L.', '{address}', 'Email: {email} · Telephone: {phone}']],
-        ['Purpose of the website', ['This website presents the international trading and sourcing activity of Worldwide Supply Operation S.L. Supply terms, availability and available documentation are confirmed for each operation.']],
+        ['Website operator', ['Worldwide Supply Operations S.L.', '{address}', 'Email: {email} · Telephone: {phone}']],
+        ['Purpose of the website', ['This website presents the international trading and sourcing activity of Worldwide Supply Operations S.L. Supply terms, availability and available documentation are confirmed for each operation.']],
         ['Contact form and personal data', ['The contact form does not send data to any server: it opens your own email application with your request ready to send to {email}. We use the details you send us only to reply to your request and, if applicable, to prepare a commercial proposal.', 'You can ask to access, correct or delete your data, or object to its use, by writing to {email}. You may also lodge a complaint with the Spanish Data Protection Agency (www.aepd.es).']],
         ['Cookies and analytics', ['This website does not use its own cookies, advertising or visitor analytics, and does not load content from third parties. Languages are selected through links to separate pages.']],
         ['Images', ['Images are conceptual representations generated with AI. They do not identify facilities, vessels or assets owned by WSO.']],
-        ['Intellectual property', ['The texts, design and brand of this website belong to Worldwide Supply Operation S.L. They may not be reproduced without permission.']]
+        ['Intellectual property', ['The texts, design and brand of this website belong to Worldwide Supply Operations S.L. They may not be reproduced without permission.']]
       ]
     },
     notFound: { title: 'Page not found', text: 'The page you are looking for does not exist or has moved.', back: 'Back to home' }
@@ -134,7 +134,7 @@ module.exports = {
       description: 'WSO conecta productores internacionales con compradores industriales en Europa, Latinoamérica y el Golfo: combustibles, lubricantes y petroquímica.',
       ogAlt: 'Imagen conceptual de una terminal de GNL al atardecer',
       legalTitle: 'Información legal y privacidad | WSO',
-      legalDescription: 'Aviso legal e información de privacidad de wsonet.com, la web de Worldwide Supply Operation S.L., Madrid.',
+      legalDescription: 'Aviso legal e información de privacidad de wsonet.com, la web de Worldwide Supply Operations S.L., Madrid.',
       notFoundTitle: 'Página no encontrada | WSO'
     },
     skip: 'Saltar al contenido',
@@ -212,8 +212,8 @@ module.exports = {
     track: {
       eyebrow: 'Trayectoria', title: ['Operaciones,', 'no promesas.'],
       text: 'Años de compras internacionales y relaciones con proveedores en Asia, con mercancía entregada a clientes en España y en el extranjero.',
-      stats: ['años en comercio internacional', 'países de origen', 'operaciones completadas', 'contenedores o toneladas enviados'],
-      draftNote: 'Borrador: cifras pendientes de confirmar por WSO. No publicar con marcadores.',
+      stats: ['años de comercio exterior', 'países de origen', 'operaciones completadas', 'contenedores enviados'],
+      countries: 'China, India, Vietnam, Turquía, Malasia, Perú, Brasil y más.',
       cards: [
         ['solar-glass', 'Industria y energía', 'Vidrio y soluciones solares', 'Vidrio solar, vidrio de baja emisividad, vidrio float y espejos para energía termosolar.', 'Imagen conceptual de espejos de una central termosolar'],
         ['manufacturing', 'Proveedores y competitividad', 'Sourcing y fabricación', 'Identificación de proveedores y alternativas de fabricación internacional para hacer más competitivas las compras industriales.', 'Imagen conceptual de una fundición industrial'],
@@ -242,12 +242,12 @@ module.exports = {
     legal: {
       title: 'Información legal y privacidad', crumb: 'Información legal y privacidad', home: 'Inicio', back: 'Volver al inicio',
       sections: [
-        ['Titular de la web', ['Worldwide Supply Operation S.L.', '{address}', 'Correo: {email} · Teléfono: {phone}']],
-        ['Finalidad de la web', ['Esta web presenta la actividad de trading y sourcing internacional de Worldwide Supply Operation S.L. Las condiciones de suministro, la disponibilidad y la documentación se confirman para cada operación.']],
+        ['Titular de la web', ['Worldwide Supply Operations S.L.', '{address}', 'Correo: {email} · Teléfono: {phone}']],
+        ['Finalidad de la web', ['Esta web presenta la actividad de trading y sourcing internacional de Worldwide Supply Operations S.L. Las condiciones de suministro, la disponibilidad y la documentación se confirman para cada operación.']],
         ['Formulario de contacto y datos personales', ['El formulario no envía datos a ningún servidor: abre tu propia aplicación de correo con la solicitud lista para enviar a {email}. Usamos los datos que nos envías solo para responder a tu solicitud y, en su caso, preparar una propuesta comercial.', 'Puedes pedir el acceso, la rectificación o la supresión de tus datos, u oponerte a su uso, escribiendo a {email}. También puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).']],
         ['Cookies y analítica', ['Esta web no utiliza cookies propias, publicidad ni analítica de visitantes, y no carga contenidos de terceros. El idioma se selecciona mediante enlaces a páginas independientes.']],
         ['Imágenes', ['Las imágenes son representaciones conceptuales generadas con IA. No identifican instalaciones, buques ni activos propiedad de WSO.']],
-        ['Propiedad intelectual', ['Los textos, el diseño y la marca de esta web pertenecen a Worldwide Supply Operation S.L. No pueden reproducirse sin autorización.']]
+        ['Propiedad intelectual', ['Los textos, el diseño y la marca de esta web pertenecen a Worldwide Supply Operations S.L. No pueden reproducirse sin autorización.']]
       ]
     },
     notFound: { title: 'Página no encontrada', text: 'La página que buscas no existe o ha cambiado de dirección.', back: 'Volver al inicio' }

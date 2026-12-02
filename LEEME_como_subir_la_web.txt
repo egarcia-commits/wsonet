@@ -5,7 +5,7 @@ CÓMO SUBIR LA WEB A wsonet.com (Bluehost / cPanel)
 2. Arriba a la derecha pulsa "Configuración" y marca "Mostrar archivos ocultos (dotfiles)". Guarda.
 3. Entra en la carpeta public_html.
    - Recomendado: antes, selecciona todo lo que hay y pulsa "Comprimir" para guardar una copia de la web actual (por ejemplo web_antigua_backup.zip) y descárgala.
-4. Pulsa "Cargar" (Upload) y sube el archivo wsonet.com_web_v1.zip.
+4. Pulsa "Cargar" (Upload) y sube el archivo wsonet.com_web_v2.zip.
 5. Vuelve a public_html, haz clic derecho en el zip → "Extraer" → en public_html. Acepta sobrescribir.
    Deben quedar, entre otros: index.html, la carpeta en/, aviso-legal/, assets/, img/, fonts/, el archivo .htaccess y la carpeta .well-known.
 6. Borra el zip de public_html (ya no hace falta).

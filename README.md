@@ -1,6 +1,6 @@
 # WSO – wsonet.com
 
-Static bilingual website (ES at `/`, EN at `/en/`) for Worldwide Supply Operation S.L.
+Static bilingual website (ES at `/`, EN at `/en/`) for Worldwide Supply Operations S.L.
 Design and copy replicate the approved PDF "WSO landing (EN)"; Spanish is a faithful translation.
 
 - `content/site.js` – all texts (ES + EN). `site.config.json` – company data, URLs, track-record figures (`"stats": null` hides them in production).

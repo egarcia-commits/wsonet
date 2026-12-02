@@ -1,7 +1,7 @@
 {
   "brand": "WSO",
   "name": "Worldwide Supply Operations",
-  "legalName": "Worldwide Supply Operation S.L.",
+  "legalName": "Worldwide Supply Operations S.L.",
   "siteUrl": "https://wsonet.com",
   "draftUrl": "https://egarcia-commits.github.io/wsonet",
   "draftBase": "/wsonet/",
@@ -15,6 +15,6 @@
     "city": "Madrid",
     "countryCode": "ES"
   },
-  "stats": null,
+  "stats": ["25", "7+", "300+", "700+"],
   "year": 2026
 }

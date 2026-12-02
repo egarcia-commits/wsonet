@@ -1,6 +1,6 @@
 # Informe de seguridad – wsonet.com
 
-Fecha: 2 de diciembre de 2026 · Versión revisada: build de producción `dist-prod/` (zip v1)
+Fecha: 2 de diciembre de 2026 · Versión revisada: build de producción `dist-prod/` (zip v2)
 
 ## Resumen
 La web es **estática** (solo HTML, CSS, JS propio, imágenes y fuentes): no hay base de datos, ni PHP, ni WordPress, ni panel de administración que se pueda atacar. El formulario no envía datos a ningún servidor: abre el programa de correo del visitante con la solicitud lista para mandar a info@wsonet.com. No hay cookies, analítica ni scripts de terceros.
@@ -31,7 +31,7 @@ La web es **estática** (solo HTML, CSS, JS propio, imágenes y fuentes): no hay
 4. Si al subir aparece **Error 500**: renombra `.htaccess` a `htaccess.txt` para que la web vuelva, y avísame con el mensaje de *Errors* de cPanel.
 5. **HSTS**: está con `includeSubDomains`. Si tienes subdominios sin SSL (p. ej. `mail.wsonet.com` usado por web), avísame y lo quito. No se ha activado "preload".
 6. Cuentas: activa la **verificación en dos pasos** en Bluehost y en el registrador del dominio; es la principal vía de ataque de una web estática.
-7. El texto legal (aviso legal y privacidad) está basado en la web actual; **falta el CIF y los datos del Registro Mercantil**, que la ley (LSSI) pide en el aviso legal. Recomiendo revisión por un abogado.
+7. El texto legal (aviso legal y privacidad) está basado en la web actual. Por decisión de WSO **no se publican datos registrales** (CIF, Registro Mercantil). Ten en cuenta que la LSSI los pide en el aviso legal: recomiendo que lo revise un abogado.
 
 ## Pruebas tras subir (5 minutos)
 - Abrir https://wsonet.com, https://wsonet.com/en/ y https://www.wsonet.com (debe redirigir).

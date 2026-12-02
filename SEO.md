@@ -21,5 +21,5 @@
 4. **Google Business Profile**: crear la ficha "Worldwide Supply Operations (WSO)" con la dirección de C/ Playa de Riazor 22, teléfono +34 91 140 59 24 y web. Categoría sugerida: "Empresa de importación y exportación". Verificar por correo postal o vídeo. Usar exactamente el mismo nombre, dirección y teléfono que la web.
 5. **LinkedIn de empresa**: misma descripción corta que la web y enlace a wsonet.com (y la web debería enlazar al LinkedIn cuando exista: pásame la URL).
 6. **Contenido**: lo que más posiciona en B2B son páginas propias por línea de producto (p. ej. `/lubricantes-aceites-base/`, `/petroquimica-plasticos/`) con especificaciones típicas, Incoterms y documentación. Cuando quieras, las añado con el mismo diseño.
-7. **Cifras de trayectoria**: en cuanto WSO confirme los 4 datos (años, países, operaciones, toneladas/contenedores), se publican; dan confianza y mejoran la conversión.
+7. **Cifras de trayectoria** ya publicadas (25 años, 7+ países de origen, 300+ operaciones, 700+ contenedores): mantenlas actualizadas; dan confianza y mejoran la conversión.
 8. Revisar Search Console una vez al mes (consultas, clics, errores de indexación).

@@ -145,7 +145,8 @@ address{font-style:normal}
 .stats li{padding:28px 24px;border:1px solid var(--line)}
 .stats--draft li{border:2px dotted var(--red)}
 .stats__n{display:block;font-family:var(--display);font-size:44px;font-weight:500;line-height:1;margin-bottom:12px}
-.stats__l{font-size:13px;color:var(--muted)}
+.stats__l{display:block;font-size:13px;color:var(--muted)}
+.stats__x{display:block;font-size:12.5px;line-height:1.5;color:var(--ink);margin-top:8px}
 .stats__note{color:var(--red-t);font-size:13px;margin-top:20px;font-weight:500}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
 .card__img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:28px;background:var(--paper)}
