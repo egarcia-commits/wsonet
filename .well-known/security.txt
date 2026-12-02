@@ -1,0 +1,4 @@
+Contact: mailto:info@wsonet.com
+Expires: 2027-12-02T00:00:00Z
+Preferred-Languages: es, en
+Canonical: https://egarcia-commits.github.io/wsonet/.well-known/security.txt
