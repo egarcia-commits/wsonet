@@ -236,7 +236,7 @@ address{font-style:normal}
   .comp__media{min-height:0;aspect-ratio:16/10}
   .comp__panel{padding:var(--sec) var(--gut)}
   .stats{grid-template-columns:repeat(2,1fr)}
-  .cards{grid-template-columns:repeat(2,1fr)}
+  .cards{gap:20px}
   .ftr__top{grid-template-columns:1fr 1fr}
   .ftr__nav{grid-column:1/-1}
   .ftr__nav ul{justify-content:flex-start}
