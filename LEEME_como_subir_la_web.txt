@@ -1,0 +1,16 @@
+CÓMO SUBIR LA WEB A wsonet.com (Bluehost / cPanel)
+==================================================
+
+1. Entra en Bluehost → Websites → wsonet.com → cPanel → "Administrador de archivos" (File Manager).
+2. Arriba a la derecha pulsa "Configuración" y marca "Mostrar archivos ocultos (dotfiles)". Guarda.
+3. Entra en la carpeta public_html.
+   - Recomendado: antes, selecciona todo lo que hay y pulsa "Comprimir" para guardar una copia de la web actual (por ejemplo web_antigua_backup.zip) y descárgala.
+4. Pulsa "Cargar" (Upload) y sube el archivo wsonet.com_web_v1.zip.
+5. Vuelve a public_html, haz clic derecho en el zip → "Extraer" → en public_html. Acepta sobrescribir.
+   Deben quedar, entre otros: index.html, la carpeta en/, aviso-legal/, assets/, img/, fonts/, el archivo .htaccess y la carpeta .well-known.
+6. Borra el zip de public_html (ya no hace falta).
+7. Activa el SSL gratuito: cPanel → "SSL/TLS Status" → selecciona wsonet.com y www.wsonet.com → "Run AutoSSL". Espera a que salga el candado verde.
+8. Comprueba: https://wsonet.com (español), https://wsonet.com/en/ (inglés) y que https://www.wsonet.com redirige.
+9. Si ves "Error 500": renombra .htaccess a htaccess.txt y avisa.
+
+Después: dar de alta la web en Google Search Console y enviar https://wsonet.com/sitemap.xml (ver SEO.md).
